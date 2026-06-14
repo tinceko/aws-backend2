@@ -6,7 +6,7 @@ namespace WebApplication1.Controllers
     [Route("[controller]")]
     public class CarsController : ControllerBase
     {
-        [Route("Get")]
+        [HttpGet("Get")]
         public List<Car> Get()
         {
            Car c1 = new Car
